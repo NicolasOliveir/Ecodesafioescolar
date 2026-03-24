@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:123}

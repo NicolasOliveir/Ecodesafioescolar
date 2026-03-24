@@ -1,0 +1,30 @@
+cff-version: 1.0.1
+message: Sistema
+title: EcoDesafio Escolar
+authors:
+  - family-names: Monteiro Parreiras
+    given-names: Arthur
+  - family-names: Henrique Gomes Quaresma
+    given-names: Gustavo
+  - family-names: Carlo Machado de Oliveira
+    given-names: Jean
+  - family-names: Santiago Novais
+    given-names: Laura
+  - family-names: Henrique Fonseca de Oliveira
+    given-names: Nicolas
+  - family-names: da Silva Monteiro
+    given-names: Vitor
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Marcia Gomes Amaral
+    given-names: Cleia
+keywords:
+  - escolas
+  - desafios
+  - sustentabilidade
+  - meio ambiente
+  - educação
+repository-code: https://github.com/ICEI-PUC-Minas-PBR-SI/pbr-si-2024-2-p5-tias-t1-9155101-ecodesafioescolar
+license: CC-BY-4.0
+version: 1.0.0
+date-released:

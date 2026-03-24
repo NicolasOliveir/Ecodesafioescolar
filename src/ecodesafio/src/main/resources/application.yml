@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecodesafio
+    username: postgres
+    password: 123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  application:
+    name: ecodesafio
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  mvc:
+    async:
+      request-timeout: 180000  # 3 minutes for AI generation requests
+
+server:
+  tomcat:
+    connection-timeout: 180000  # 3 minutes
+  servlet:
+    context-path: /
+
+ecodesafio:
+  openai:
+    api-key: ${OPENAI_API_KEY:QUALQUER}
+  security:
+    secret: ${SECURITY_SECRET:ShaolinMatadorDePorco}
